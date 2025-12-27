@@ -1,0 +1,7 @@
+result
+build/
+.direnv/
+.vscode/
+.idea/
+.vs/
+.cache/
